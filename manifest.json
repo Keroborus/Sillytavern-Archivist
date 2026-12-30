@@ -1,0 +1,13 @@
+{
+    "display_name": "Archivist",
+    "description": "Keeps every chat in reach: a bar above the chat with your grouped chats, a window with all chats from all cards, a reader for old chats, and Living World's mood and events.",
+    "loading_order": 40,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Personal",
+    "version": "2.0.0",
+    "homePage": "",
+    "auto_update": false
+}
